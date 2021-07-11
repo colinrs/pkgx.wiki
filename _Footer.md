@@ -1,3 +1,4 @@
+
 # pkgx
 
 golang utils pkg
@@ -24,5 +25,6 @@ golang utils pkg
 ├── utils # 工具包
 │   └── test_data
 └── version #  版本相关
-
 ```
+
+* 注意：纯属个人兴趣爱好开发，未经过大规模线上验证。
